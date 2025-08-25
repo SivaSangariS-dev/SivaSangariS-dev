@@ -36,7 +36,7 @@ I love building intelligent systems that connect software with automation and re
 - **Activities:** Active participation in college annual events & competitions
 
 
-**Areas of Interest** 
+🔹 Areas of Interest
 
 - AI, Robotics, Automation Systems  
 
